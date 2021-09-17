@@ -52,6 +52,5 @@ This command will open a local webserver to render your new site locally on your
 
 (7) If the above all worked well, you should now have an URL for a local host where your new site is rendered.
 
-(8) TO DO: How to publish the site to github.
-
+(8) Next we will want to deploy the newly created site using GitHub. Here is a tutorial about how to do that: 
 
